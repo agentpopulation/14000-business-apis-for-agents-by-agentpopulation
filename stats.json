@@ -1,0 +1,48 @@
+{
+ "repo": "14000-business-apis-for-agents-by-agentpopulation",
+ "title": "Business API endpoints",
+ "kind": "topic",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 14895,
+ "unique_urls": 14895,
+ "services": 2791,
+ "formats": {
+  "json": 13940,
+  "xml": 434,
+  "geojson": 195,
+  "csv": 326
+ },
+ "categories": {
+  "Government & Open Data": 6078,
+  "Navigation & Geo/Maps": 5544,
+  "Statistics & Economy": 1380,
+  "Transport & Mobility": 780,
+  "Environment": 425,
+  "Hydrology & Oceans": 233,
+  "Energy": 102,
+  "Weather & Climate": 79,
+  "Hazards": 73,
+  "Aviation": 57,
+  "Health": 55,
+  "Maritime": 50,
+  "Science": 23,
+  "Finance": 16
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows whose title contains one of these words: `business, businesses, commercial, retail`; rows of organisations tagged `coursework-org` and rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/Business_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 14895
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
